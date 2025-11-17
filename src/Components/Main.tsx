@@ -6,7 +6,7 @@ const Main = () => {
 
   return (
     <main
-      className="flex-1 flex flex-col lg:flex-row justify-center items-center px-10 gap-10
+      className="flex-1 flex flex-col lg:flex-row justify-center items-center px-10 gap-15
         bg-[linear-gradient(to_right,rgba(229,231,235,0.4)_1px,transparent_1px),linear-gradient(to_bottom,rgba(229,231,235,0.4)_2px,transparent_2px)]
         bg-[size:80px_80px] border-b-2 border-gray-200"
       id="main"
