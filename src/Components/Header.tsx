@@ -29,7 +29,7 @@ const Header = () => {
       }`}
     >
       <div className="flex flex-col justify-center items-center text-center md:hidden lg:block">
-        <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent">
+        <h1 className="text-2xl font-bold bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">
           {t("header.title")}
         </h1>
         <h3 className="text-xl font-light">{t("header.subtitle")}</h3>
@@ -38,10 +38,10 @@ const Header = () => {
       {/* Navigation - centrée sur md+ */}
       <div className="flex-1 md:flex md:justify-center lg:justify-end">
         <nav>
-          <ul className="flex justify-between items-center gap-8 text-xl text-gray-400 font-medium">
+          <ul className="flex justify-between items-center gap-12 text-xl text-gray-400 font-medium">
             <li>
               <a
-                className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100"
+                className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100 text-sm"
                 href="#main"
               >
                 {t("nav.home")}
@@ -49,7 +49,7 @@ const Header = () => {
             </li>
             <li>
               <a
-                className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100"
+                className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100 text-sm"
                 href="#about"
               >
                 {t("nav.about")}
@@ -57,7 +57,7 @@ const Header = () => {
             </li>
             <li>
               <a
-                className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100"
+                className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100 text-sm"
                 href="#projects"
               >
                 {t("nav.projects")}
@@ -67,7 +67,7 @@ const Header = () => {
               <LanguageButton />
             </li>
             <li>
-              <Link label={t("buttons.contact")} href="#contact" />
+              <Link label={t("buttons.contact")} href="#contact" size="sm" />
             </li>
           </ul>
         </nav>
