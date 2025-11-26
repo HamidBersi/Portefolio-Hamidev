@@ -24,7 +24,8 @@ function MediaCard() {
         </a>
 
         <a
-          href="https://www.linkedin.com/in/hamid-bersi"
+          href="https://www.linkedin.com/in/hamid-bersi-71b944334/
+          "
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 p-5 bg-gray-100 rounded-xl hover:bg-gray-200 transition-colors"

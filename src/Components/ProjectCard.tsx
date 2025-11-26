@@ -19,17 +19,43 @@ const ProjectCard = ({
   const { t } = useTranslation();
 
   return (
-    <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+    <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow flex flex-col h-full">
       <div className="relative overflow-hidden">
         <img
           src={image}
           alt={title}
           className="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
         />
+
+        {github && (
+          <a
+            href={github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute top-3 right-3 bg-white/90 text-gray-800 rounded-full p-2 shadow hover:bg-white transition-colors"
+            aria-label={`Open ${title} on GitHub`}
+          >
+            <FaGithub className="w-4 h-4" />
+          </a>
+        )}
       </div>
 
-      <div className="p-6">
-        <h3 className="font-bold text-xl text-gray-900 mb-3">{title}</h3>
+      <div className="p-6 flex flex-col flex-1">
+        <h3 className="font-bold text-xl text-gray-900 mb-3">
+          {github ? (
+            <a
+              href={github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 hover:underline"
+            >
+              <span>{title}</span>
+              <FaGithub className="text-gray-700" />
+            </a>
+          ) : (
+            <span>{title}</span>
+          )}
+        </h3>
 
         <div className="flex flex-wrap gap-2 mb-4">
           {technologies.map((tech, index) => (
@@ -42,7 +68,8 @@ const ProjectCard = ({
           ))}
         </div>
 
-        <div className="flex gap-3 justify-center">
+        {/* boutons alignés en bas */}
+        <div className="mt-auto flex gap-3 justify-center">
           {demo && (
             <a
               href={demo}
