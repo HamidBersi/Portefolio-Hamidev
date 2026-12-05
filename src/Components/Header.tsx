@@ -24,21 +24,22 @@ const Header = () => {
 
   return (
     <header
-      className={`hidden md:flex h-25 fixed top-0 z-50 w-full items-center px-8 py-3 bg-white shadow-md transition-transform duration-300 ${
-        showHeader ? "translate-y-0" : "-translate-y-full sm:hidden"
+      className={`flex flex-wrap gap-3 fixed top-0 z-50 w-full items-center justify-between px-4 md:px-8 py-3 bg-white shadow-md transition-transform duration-300 ${
+        showHeader ? "translate-y-0" : "-translate-y-full"
       }`}
     >
-      <div className="flex flex-col justify-center items-center text-center md:hidden lg:block">
-        <h1 className="text-2xl font-bold bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">
+      <div className="flex flex-col justify-center">
+        <h1 className="text-lg md:text-2xl font-bold bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">
           {t("header.title")}
         </h1>
-        <h3 className="text-xl font-light">{t("header.subtitle")}</h3>
+        <h3 className="text-sm md:text-base font-light text-gray-600">
+          {t("header.subtitle")}
+        </h3>
       </div>
 
-      {/* Navigation - centrée sur md+ */}
-      <div className="flex-1 md:flex md:justify-center lg:justify-end">
+      <div className="flex justify-end">
         <nav>
-          <ul className="flex justify-between items-center gap-12 text-xl text-gray-400 font-medium">
+          <ul className="flex flex-wrap justify-end items-center gap-4 md:gap-8 text-gray-400 font-medium">
             <li>
               <a
                 className="relative text-gray-500 hover:text-blue-500 transition-colors after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-[2px] after:bg-blue-500 after:scale-x-0 after:origin-left after:transition-transform after:duration-300 hover:after:scale-x-100 text-sm"

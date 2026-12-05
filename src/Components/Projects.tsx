@@ -8,6 +8,7 @@ const projects = [
     technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     github: "https://github.com/HamidBersi/Felicita-suggestion",
     demo: "https://felicita-suggestion.vercel.app",
+    live: true,
   },
   {
     id: "grappa",
@@ -15,6 +16,7 @@ const projects = [
     technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     github: "https://github.com/HamidBersi/La-Grappa-menu",
     demo: "https://la-grappa-menu.vercel.app",
+    live: true,
   },
   {
     id: "site",
@@ -22,6 +24,7 @@ const projects = [
     technologies: ["Next.js", "TypeScript", "next-intl"],
     github: "https://github.com/HamidBersi/Feliccita-Site",
     demo: "https://feliccita-site.vercel.app",
+    live: true,
   },
   {
     id: "restogest",
@@ -62,6 +65,7 @@ const Projects = () => {
               technologies={[...project.technologies]}
               github={project.github}
               demo={"demo" in project ? project.demo : undefined}
+              live={"live" in project ? project.live : false}
             />
           ))}
         </div>

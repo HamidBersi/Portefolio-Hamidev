@@ -3,17 +3,17 @@ import Main from "./Components/Main";
 import About from "./Components/About";
 import Projects from "./Components/Projects";
 import Contact from "./Components/Contact";
+import Footer from "./Components/Footer";
 
 const App = () => {
   return (
     <>
-      <div className="h-screen flex flex-col">
-        <Header />
-        <Main />
-      </div>
+      <Header />
+      <Main />
       <About />
       <Projects />
       <Contact />
+      <Footer />
     </>
   );
 };

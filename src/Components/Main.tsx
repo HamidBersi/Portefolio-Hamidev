@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import Link from "./Button";
-import Footer from "./Footer";
 
 const Main = () => {
   const { t } = useTranslation();
@@ -8,9 +7,8 @@ const Main = () => {
   return (
     <>
       <main
-        className="flex-1 flex flex-col lg:flex-row justify-center items-center px-10 gap-10
-          bg-gradient-to-br from-gray-100/80 via-gray-200/60 to-gray-50/40
-          bg-[size:80px_80px] border-b-2 border-gray-200"
+        className="flex flex-col lg:flex-row justify-center items-center px-6 pt-48 md:pt-32 pb-16 gap-10
+          bg-gradient-to-br from-gray-100 via-white to-gray-50 border-b border-gray-200"
         id="main"
       >
         <div className="flex flex-col justify-center items-center max-w-lg">
@@ -24,7 +22,16 @@ const Main = () => {
             {t("header.subtitle")}
           </h3>
           <p className="my-6 text-center">{t("main.description")}</p>
-          <Link label={t("buttons.projects")} href="#projects" />
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link label={t("buttons.projects")} href="#projects" />
+            <a
+              href="/CV-Hamid-Bersi.pdf"
+              download="CV-Hamid-Bersi.pdf"
+              className="inline-flex items-center py-3 px-5 text-xl rounded-xl border-2 border-blue-700 text-blue-700 hover:bg-blue-700 hover:text-white transition-colors"
+            >
+              {t("buttons.cv")}
+            </a>
+          </div>
         </div>
         <div>
           <img
@@ -36,7 +43,6 @@ const Main = () => {
           />
         </div>
       </main>
-      <Footer />
     </>
   );
 };

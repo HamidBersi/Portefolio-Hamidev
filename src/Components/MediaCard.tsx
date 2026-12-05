@@ -1,11 +1,11 @@
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaFilePdf } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
 
 function MediaCard() {
   const { t } = useTranslation();
 
   return (
-    <div className="h-145 w-[80%] md:w-[45%]  mx-auto mt-10 p-6 bg-white shadow-lg rounded-2xl text-center">
+    <div className="w-[80%] md:w-[45%] mx-auto mt-10 p-6 bg-white shadow-lg rounded-2xl text-center">
       <h2 className="text-2xl font-semibold text-blue-600 mb-6">
         {t("contact.title")}
       </h2>
@@ -24,8 +24,7 @@ function MediaCard() {
         </a>
 
         <a
-          href="https://www.linkedin.com/in/hamid-bersi-71b944334/
-          "
+          href="https://www.linkedin.com/in/hamid-bersi-71b944334/"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 p-5 bg-gray-100 rounded-xl hover:bg-gray-200 transition-colors"
@@ -35,7 +34,16 @@ function MediaCard() {
         </a>
 
         <a
-          href="https://github.com/hamidev"
+          href="/CV-Hamid-Bersi.pdf"
+          download="CV-Hamid-Bersi.pdf"
+          className="flex items-center gap-3 p-5 bg-gray-100 rounded-xl hover:bg-gray-200 transition-colors"
+        >
+          <FaFilePdf className="w-5 h-5 text-red-600" />
+          <span className="text-gray-800 font-medium">{t("buttons.cv")}</span>
+        </a>
+
+        <a
+          href="https://github.com/HamidBersi"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 p-5 bg-gray-100 rounded-xl hover:bg-gray-200 transition-colors"

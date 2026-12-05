@@ -1,7 +1,13 @@
+import { useTranslation } from "react-i18next";
+
 const Footer = () => {
+  const { t } = useTranslation();
+
   return (
-    <footer className="w-full py-4 bg-gray-800 text-white text-center fixed bottom-0">
-      <p>&copy; {new Date().getFullYear()} Hamid BERSI. All rights reserved.</p>
+    <footer className="w-full py-6 bg-gray-800 text-white text-center">
+      <p>
+        &copy; {new Date().getFullYear()} Hamid BERSI. {t("footer.rights")}
+      </p>
     </footer>
   );
 };

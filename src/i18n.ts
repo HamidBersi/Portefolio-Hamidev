@@ -19,7 +19,8 @@ export const resources = {
       },
       buttons: { 
         contact: "Contactez-moi",
-        projects: "Mes Projets"
+        projects: "Mes Projets",
+        cv: "Mon CV"
       },
       main: {
         hello: "Bonjour, Je suis",
@@ -29,26 +30,26 @@ export const resources = {
         title: "À Propos de moi",
         description: "Je prépare une alternance de technicien supérieur systèmes et réseaux. J’ai déjà mis en service des outils utilisés chaque jour : menus, suggestions du jour et espace gérant.",
         technicalSkills: "Compétences techniques",
-        softSkills: "Compétences douces",
-        frontend: "Front-end",
-        backend: "Back-end",
-        design: "Design",
+        softSkills: "En pratique",
+        systems: "Systèmes",
+        data: "Données",
+        apps: "Applications",
         skills: {
-          teamwork: {
-            title: "Travail d'équipe",
-            description: "Collaboration efficace dans les projets de groupe"
+          production: {
+            title: "Mise en service",
+            description: "Menus et suggestions déjà utilisés en salle"
           },
-          learning: {
-            title: "Apprentissage continu",
-            description: "Passion pour l'apprentissage de nouvelles technologies"
+          updates: {
+            title: "Mises à jour",
+            description: "Carte, prix et ruptures depuis le téléphone"
           },
-          creativity: {
-            title: "Créativité",
-            description: "Approche innovante pour résoudre les problèmes"
+          followup: {
+            title: "Suivi",
+            description: "Impression, QR code et carte tenus à jour"
           },
-          adaptability: {
-            title: "Adaptabilité",
-            description: "Capacité à s'adapter rapidement aux changements"
+          languages: {
+            title: "Langues",
+            description: "Interfaces en français, anglais, allemand et italien"
           }
         }
       },
@@ -56,6 +57,7 @@ export const resources = {
         title: "Mes Projets",
         demo: "Demo",
         code: "Code",
+        live: "En production",
         items: {
           felicita: {
             title: "Félicità — menu et suggestions",
@@ -93,12 +95,15 @@ export const resources = {
           email: "Email",
           emailPlaceholder: "votre@email.com",
           message: "Message",
-          messagePlaceholder: "Parlez-moi de votre projet...",
+          messagePlaceholder: "Un poste en alternance, une question...",
           send: "Envoyer le message",
           sending: "Envoi en cours...",
           success: "Message envoyé avec succès !",
           error: "Une erreur est survenue. Réessayez."
         }
+      },
+      footer: {
+        rights: "Tous droits réservés."
       }
     }
   },
@@ -116,7 +121,8 @@ export const resources = {
       },
       buttons: { 
         contact: "Contact me",
-        projects: "My Projects"
+        projects: "My Projects",
+        cv: "My CV"
       },
       main: {
         hello: "Hello, I am",
@@ -126,26 +132,26 @@ export const resources = {
         title: "About me",
         description: "I am preparing a systems and networks apprenticeship. I have already put tools into daily use: menus, daily suggestions, and a manager area.",
         technicalSkills: "Technical Skills",
-        softSkills: "Soft Skills",
-        frontend: "Front-end",
-        backend: "Back-end",
-        design: "Design",
+        softSkills: "In practice",
+        systems: "Systems",
+        data: "Data",
+        apps: "Applications",
         skills: {
-          teamwork: {
-            title: "Teamwork",
-            description: "Effective collaboration in group projects"
+          production: {
+            title: "In service",
+            description: "Menus and suggestions already used in the dining room"
           },
-          learning: {
-            title: "Continuous Learning",
-            description: "Passion for learning new technologies"
+          updates: {
+            title: "Updates",
+            description: "Menu, prices and sold-out items from the phone"
           },
-          creativity: {
-            title: "Creativity",
-            description: "Innovative approach to problem solving"
+          followup: {
+            title: "Follow-up",
+            description: "Printing, QR code and menu kept up to date"
           },
-          adaptability: {
-            title: "Adaptability",
-            description: "Ability to quickly adapt to changes"
+          languages: {
+            title: "Languages",
+            description: "Interfaces in French, English, German and Italian"
           }
         }
       },
@@ -153,6 +159,7 @@ export const resources = {
         title: "My Projects",
         demo: "Demo",
         code: "Code",
+        live: "In production",
         items: {
           felicita: {
             title: "Félicità — menu and suggestions",
@@ -190,12 +197,15 @@ export const resources = {
           email: "Email",
           emailPlaceholder: "your@email.com",
           message: "Message",
-          messagePlaceholder: "Tell me about your project...",
+          messagePlaceholder: "An apprenticeship role, a question...",
           send: "Send message",
           sending: "Sending...",
           success: "Message sent successfully!",
           error: "An error occurred. Please try again."
         }
+      },
+      footer: {
+        rights: "All rights reserved."
       }
     }
   },
@@ -213,7 +223,8 @@ export const resources = {
       },
       buttons: { 
         contact: "Kontaktieren Sie mich",
-        projects: "Meine Projekte"
+        projects: "Meine Projekte",
+        cv: "Lebenslauf"
       },
       main: {
         hello: "Hallo, ich bin",
@@ -223,26 +234,26 @@ export const resources = {
         title: "Über mich",
         description: "Ich bereite eine Ausbildung als Techniker für Systeme und Netzwerke vor. Einige Werkzeuge sind bereits täglich im Einsatz: Speisekarten, Tagesempfehlungen und ein Bereich für die Leitung.",
         technicalSkills: "Technische Fähigkeiten",
-        softSkills: "Soft Skills",
-        frontend: "Front-end",
-        backend: "Back-end",
-        design: "Design",
+        softSkills: "In der Praxis",
+        systems: "Systeme",
+        data: "Daten",
+        apps: "Anwendungen",
         skills: {
-          teamwork: {
-            title: "Teamarbeit",
-            description: "Effektive Zusammenarbeit in Gruppenprojekten"
+          production: {
+            title: "Im Einsatz",
+            description: "Speisekarten und Empfehlungen bereits im Saal genutzt"
           },
-          learning: {
-            title: "Kontinuierliches Lernen",
-            description: "Leidenschaft für das Erlernen neuer Technologien"
+          updates: {
+            title: "Aktualisierungen",
+            description: "Karte, Preise und Ausverkauftes vom Telefon aus"
           },
-          creativity: {
-            title: "Kreativität",
-            description: "Innovativer Ansatz zur Problemlösung"
+          followup: {
+            title: "Nachverfolgung",
+            description: "Druck, QR-Code und Karte auf dem neuesten Stand"
           },
-          adaptability: {
-            title: "Anpassungsfähigkeit",
-            description: "Fähigkeit, sich schnell an Veränderungen anzupassen"
+          languages: {
+            title: "Sprachen",
+            description: "Oberflächen auf Französisch, Englisch, Deutsch und Italienisch"
           }
         }
       },
@@ -250,6 +261,7 @@ export const resources = {
         title: "Meine Projekte",
         demo: "Demo",
         code: "Code",
+        live: "Im Einsatz",
         items: {
           felicita: {
             title: "Félicità — Karte und Empfehlungen",
@@ -287,12 +299,15 @@ export const resources = {
           email: "E-Mail",
           emailPlaceholder: "ihre@email.com",
           message: "Nachricht",
-          messagePlaceholder: "Erzählen Sie mir von Ihrem Projekt...",
+          messagePlaceholder: "Eine Ausbildungsstelle, eine Frage...",
           send: "Nachricht senden",
           sending: "Senden...",
           success: "Nachricht erfolgreich gesendet!",
           error: "Ein Fehler ist aufgetreten. Versuchen Sie es erneut."
         }
+      },
+      footer: {
+        rights: "Alle Rechte vorbehalten."
       }
     }
   }

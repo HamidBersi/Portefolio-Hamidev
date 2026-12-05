@@ -1,14 +1,19 @@
-import { FaHtml5, FaCss3Alt, FaReact, FaNodeJs } from "react-icons/fa";
 import {
-  SiJavascript,
-  SiExpress,
+  FaReact,
+  FaNodeJs,
+  FaServer,
+  FaStore,
+  FaMobileAlt,
+  FaLanguage,
+} from "react-icons/fa";
+import {
   SiPostgresql,
-  SiSequelize,
   SiTypescript,
+  SiDocker,
+  SiGit,
+  SiLinux,
 } from "react-icons/si";
-import { FaHandshake, FaBookOpen, FaLightbulb, FaCog } from "react-icons/fa";
-import { FaMobileAlt, FaDesktop } from "react-icons/fa";
-import { FiFigma } from "react-icons/fi";
+import { MdUpdate } from "react-icons/md";
 import { useTranslation } from "react-i18next";
 import CompetenceCard from "./SoftSkillCard";
 
@@ -17,24 +22,24 @@ const About = () => {
 
   const softSkills = [
     {
-      title: t("about.skills.teamwork.title"),
-      description: t("about.skills.teamwork.description"),
-      icon: <FaHandshake className="text-blue-500" />,
+      title: t("about.skills.production.title"),
+      description: t("about.skills.production.description"),
+      icon: <FaStore className="text-blue-500" />,
     },
     {
-      title: t("about.skills.learning.title"),
-      description: t("about.skills.learning.description"),
-      icon: <FaBookOpen className="text-green-500" />,
+      title: t("about.skills.updates.title"),
+      description: t("about.skills.updates.description"),
+      icon: <FaMobileAlt className="text-green-600" />,
     },
     {
-      title: t("about.skills.creativity.title"),
-      description: t("about.skills.creativity.description"),
-      icon: <FaLightbulb className="text-yellow-500" />,
+      title: t("about.skills.followup.title"),
+      description: t("about.skills.followup.description"),
+      icon: <MdUpdate className="text-sky-600" />,
     },
     {
-      title: t("about.skills.adaptability.title"),
-      description: t("about.skills.adaptability.description"),
-      icon: <FaCog className="text-purple-500" />,
+      title: t("about.skills.languages.title"),
+      description: t("about.skills.languages.description"),
+      icon: <FaLanguage className="text-purple-500" />,
     },
   ];
 
@@ -50,44 +55,37 @@ const About = () => {
       </h3>
       <div className="flex flex-col md:flex-row justify-between items-center gap-5  md:gap-15 my-5">
         <div className="flex flex-col justify-center items-center">
-          <h3 className="text-xl text-gray-500 my-3">{t("about.frontend")}</h3>
+          <h3 className="text-xl text-gray-500 my-3">{t("about.systems")}</h3>
           <div className="flex gap-5">
-            <FaHtml5 className="text-orange-600 text-4xl" title="HTML5" />
-            <FaCss3Alt className="text-blue-600 text-4xl" title="CSS" />
-            <SiJavascript
-              className="text-yellow-400 text-4xl"
-              title="JavaScript"
-            />
-            <FaReact className="text-blue-400 text-4xl" title="React.js" />
-            <SiTypescript
-              className="text-[#3178C6] text-4xl"
-              title="TypeScript"
-            />
+            <SiLinux className="text-gray-800 text-4xl" title="Linux" />
+            <SiDocker className="text-sky-600 text-4xl" title="Docker" />
+            <SiGit className="text-orange-600 text-4xl" title="Git" />
+            <FaServer className="text-slate-600 text-4xl" title="Serveur" />
           </div>
         </div>
         <div className="flex flex-col justify-center items-center">
-          <h3 className="text-xl text-gray-500 my-3">{t("about.backend")}</h3>
+          <h3 className="text-xl text-gray-500 my-3">{t("about.data")}</h3>
           <div className="flex gap-5">
-            <FaNodeJs className="text-green-600 text-4xl" title="Node.js" />
-            <SiExpress className="text-gray-700 text-4xl" title="Express.js" />
             <SiPostgresql
               className="text-sky-700 text-4xl"
               title="PostgreSQL"
             />
-            <SiSequelize className="text-blue-400 text-4xl" title="Sequelize" />
           </div>
         </div>
         <div className="flex flex-col justify-center items-center">
-          <h3 className="text-xl text-gray-500 my-3">{t("about.design")}</h3>
+          <h3 className="text-xl text-gray-500 my-3">{t("about.apps")}</h3>
           <div className="flex gap-5">
-            <FaMobileAlt className="text-blue-500 text-4xl" title="mobile" />
-            <FaDesktop className="text-blue-500 text-4xl" title="desktop" />
-            <FiFigma className="text-[#F24E1E] text-4xl" title="Figma" />
+            <FaReact className="text-blue-400 text-4xl" title="React" />
+            <SiTypescript
+              className="text-[#3178C6] text-4xl"
+              title="TypeScript"
+            />
+            <FaNodeJs className="text-green-600 text-4xl" title="Node.js" />
           </div>
         </div>
       </div>
 
-      <h3 className="text-2xl font-bold text-blue-700 mt-4">
+      <h3 className="text-2xl font-bold text-blue-700 mt-8">
         {t("about.softSkills")}
       </h3>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-4 max-w-6xl mx-12">

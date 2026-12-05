@@ -8,6 +8,7 @@ interface ProjectCardProps {
   technologies: string[];
   github?: string;
   demo?: string;
+  live?: boolean;
 }
 
 const ProjectCard = ({
@@ -17,6 +18,7 @@ const ProjectCard = ({
   technologies,
   github,
   demo,
+  live,
 }: ProjectCardProps) => {
   const { t } = useTranslation();
 
@@ -33,6 +35,12 @@ const ProjectCard = ({
           <div className="flex h-48 w-full items-center justify-center bg-gradient-to-br from-slate-800 to-slate-600 px-6 text-center text-lg font-semibold text-white">
             {title}
           </div>
+        )}
+
+        {live && (
+          <span className="absolute top-3 left-3 rounded-full bg-emerald-600 px-3 py-1 text-xs font-medium text-white">
+            {t("projects.live")}
+          </span>
         )}
 
         {github && (
