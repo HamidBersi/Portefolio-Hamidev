@@ -3,7 +3,8 @@ import { useTranslation } from "react-i18next";
 
 interface ProjectCardProps {
   title: string;
-  image: string;
+  description: string;
+  image?: string;
   technologies: string[];
   github?: string;
   demo?: string;
@@ -11,6 +12,7 @@ interface ProjectCardProps {
 
 const ProjectCard = ({
   title,
+  description,
   image,
   technologies,
   github,
@@ -20,12 +22,18 @@ const ProjectCard = ({
 
   return (
     <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow flex flex-col h-full">
-      <div className="relative overflow-hidden">
-        <img
-          src={image}
-          alt={title}
-          className="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
-        />
+      <div className="relative overflow-hidden bg-gray-100">
+        {image ? (
+          <img
+            src={image}
+            alt={title}
+            className="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
+          />
+        ) : (
+          <div className="flex h-48 w-full items-center justify-center bg-gradient-to-br from-slate-800 to-slate-600 px-6 text-center text-lg font-semibold text-white">
+            {title}
+          </div>
+        )}
 
         {github && (
           <a
@@ -56,6 +64,8 @@ const ProjectCard = ({
             <span>{title}</span>
           )}
         </h3>
+
+        <p className="mb-4 text-sm leading-relaxed text-gray-600">{description}</p>
 
         <div className="flex flex-wrap gap-2 mb-4">
           {technologies.map((tech, index) => (

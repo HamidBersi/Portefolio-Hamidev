@@ -9,7 +9,7 @@ export const resources = {
     translation: {
       header: { 
         title: "Hamid BERSI", 
-        subtitle: "Développeur Fullstack" 
+        subtitle: "Alternance TSSR" 
       },
       nav: { 
         home: "Accueil", 
@@ -23,11 +23,11 @@ export const resources = {
       },
       main: {
         hello: "Bonjour, Je suis",
-        description: "Passionné par le développement web et en constante évolution dans mon apprentissage. J'aime créer des interfaces modernes, claires et fonctionnelles en explorant les dernières technologies pour donner vie à des projets uniques."
+        description: "Recherche d’un contrat d’apprentissage en systèmes et réseaux, démarrage mars 2027, à Strasbourg. Des outils sont déjà en service dans des restaurants."
       },
       about: {
         title: "À Propos de moi",
-        description: "Je suis un développeur FullStack récemment diplômé, passionné par la création de solutions numériques accessibles et performantes. J'ai récemment terminé mon stage chez HRnov.ai, une expérience enrichissante qui m'a permis de renforcer mes compétences techniques et de découvrir de nouvelles approches de développement.",
+        description: "Je prépare une alternance de technicien supérieur systèmes et réseaux. J’ai déjà mis en service des outils utilisés chaque jour : menus, suggestions du jour et espace gérant.",
         technicalSkills: "Compétences techniques",
         softSkills: "Compétences douces",
         frontend: "Front-end",
@@ -55,11 +55,37 @@ export const resources = {
       projects: {
         title: "Mes Projets",
         demo: "Demo",
-        code: "Code"
+        code: "Code",
+        items: {
+          felicita: {
+            title: "Félicità — menu et suggestions",
+            description: "Menu en 4 langues par QR code, suggestions du jour sur l’écran en salle, et espace gérant pour la carte et les suggestions."
+          },
+          grappa: {
+            title: "La Grappa — carte digitale",
+            description: "Menu en 4 langues par QR code, et espace gérant pour les plats, les prix, l’impression et le QR."
+          },
+          site: {
+            title: "Félicità — site vitrine",
+            description: "Site du restaurant : carte, suggestions, réservation et horaires, branché sur le menu en salle."
+          },
+          restogest: {
+            title: "RestoGest",
+            description: "Fournisseurs, catalogue, panier et commandes. API Express, interface React, Postgres dans Docker."
+          },
+          supply: {
+            title: "SupplyTable",
+            description: "Catalogue de fournisseurs et de produits, avec connexion et historique."
+          },
+          alentours: {
+            title: "Entreprises autour",
+            description: "Carte des entreprises autour d’un lieu, avec Google Maps."
+          }
+        }
       },
       contact: {
-        title: "Travaillons ensemble ?",
-        description: "Je suis disponible pour des projets freelance et des opportunités professionnelles. Parlons de votre projet !",
+        title: "Une alternance TSSR ?",
+        description: "Je cherche une entreprise pour un contrat d’apprentissage, à signer avant le 2 avril 2027.",
         form: {
           title: "Envoyez-moi un message",
           name: "Nom complet",
@@ -80,7 +106,7 @@ export const resources = {
     translation: {
       header: { 
         title: "Hamid BERSI", 
-        subtitle: "Fullstack Developer" 
+        subtitle: "TSSR apprenticeship" 
       },
       nav: { 
         home: "Home", 
@@ -94,11 +120,11 @@ export const resources = {
       },
       main: {
         hello: "Hello, I am",
-        description: "Passionate about web development and constantly evolving in my learning. I love creating modern, clear and functional interfaces by exploring the latest technologies to bring unique projects to life."
+        description: "Looking for a systems and networks apprenticeship, starting March 2027, in Strasbourg. Some tools are already in daily use in restaurants."
       },
       about: {
         title: "About me",
-        description: "I am a recently graduated FullStack developer, passionate about creating accessible and efficient digital solutions. I recently completed my internship at HRnov.ai, an enriching experience that allowed me to strengthen my technical skills and discover new development approaches.",
+        description: "I am preparing a systems and networks apprenticeship. I have already put tools into daily use: menus, daily suggestions, and a manager area.",
         technicalSkills: "Technical Skills",
         softSkills: "Soft Skills",
         frontend: "Front-end",
@@ -126,11 +152,37 @@ export const resources = {
       projects: {
         title: "My Projects",
         demo: "Demo",
-        code: "Code"
+        code: "Code",
+        items: {
+          felicita: {
+            title: "Félicità — menu and suggestions",
+            description: "Menu in 4 languages via QR code, daily suggestions on the dining-room screen, and a manager area for the menu and the suggestions."
+          },
+          grappa: {
+            title: "La Grappa — digital menu",
+            description: "Menu in 4 languages via QR code, and a manager area for dishes, prices, printing and the QR code."
+          },
+          site: {
+            title: "Félicità — website",
+            description: "Restaurant website: menu, suggestions, booking and hours, fed by the dining-room menu."
+          },
+          restogest: {
+            title: "RestoGest",
+            description: "Suppliers, catalog, cart and orders. Express API, React interface, Postgres in Docker."
+          },
+          supply: {
+            title: "SupplyTable",
+            description: "Supplier and product catalog, with sign-in and a history."
+          },
+          alentours: {
+            title: "Businesses nearby",
+            description: "Map of businesses around a place, with Google Maps."
+          }
+        }
       },
       contact: {
-        title: "Let's work together?",
-        description: "I am available for freelance projects and professional opportunities. Let's talk about your project!",
+        title: "A TSSR apprenticeship?",
+        description: "I am looking for a company for an apprenticeship contract, to be signed before 2 April 2027.",
         form: {
           title: "Send me a message",
           name: "Full name",
@@ -151,7 +203,7 @@ export const resources = {
     translation: {
       header: { 
         title: "Hamid BERSI", 
-        subtitle: "Fullstack-Entwickler" 
+        subtitle: "TSSR-Ausbildung" 
       },
       nav: { 
         home: "Startseite", 
@@ -165,11 +217,11 @@ export const resources = {
       },
       main: {
         hello: "Hallo, ich bin",
-        description: "Leidenschaftlich für Webentwicklung und ständig in meinem Lernen weiterentwickelnd. Ich liebe es, moderne, klare und funktionale Oberflächen zu erstellen, indem ich die neuesten Technologien erforsche."
+        description: "Suche einen Ausbildungsvertrag in Systemen und Netzwerken, Start März 2027, in Straßburg. Einige Werkzeuge sind bereits täglich in Restaurants im Einsatz."
       },
       about: {
         title: "Über mich",
-        description: "Ich bin ein kürzlich graduierter FullStack-Entwickler, leidenschaftlich für die Erstellung zugänglicher und effizienter digitaler Lösungen. Ich habe kürzlich mein Praktikum bei HRnov.ai abgeschlossen, eine bereichernde Erfahrung, die es mir ermöglichte, meine technischen Fähigkeiten zu stärken.",
+        description: "Ich bereite eine Ausbildung als Techniker für Systeme und Netzwerke vor. Einige Werkzeuge sind bereits täglich im Einsatz: Speisekarten, Tagesempfehlungen und ein Bereich für die Leitung.",
         technicalSkills: "Technische Fähigkeiten",
         softSkills: "Soft Skills",
         frontend: "Front-end",
@@ -197,11 +249,37 @@ export const resources = {
       projects: {
         title: "Meine Projekte",
         demo: "Demo",
-        code: "Code"
+        code: "Code",
+        items: {
+          felicita: {
+            title: "Félicità — Karte und Empfehlungen",
+            description: "Speisekarte in 4 Sprachen per QR-Code, Tagesempfehlungen auf dem Bildschirm im Saal, und ein Bereich für die Leitung."
+          },
+          grappa: {
+            title: "La Grappa — digitale Karte",
+            description: "Speisekarte in 4 Sprachen per QR-Code, und ein Bereich für Gerichte, Preise, Druck und den QR-Code."
+          },
+          site: {
+            title: "Félicità — Website",
+            description: "Website des Restaurants: Karte, Empfehlungen, Reservierung und Öffnungszeiten, an die Karte im Saal angebunden."
+          },
+          restogest: {
+            title: "RestoGest",
+            description: "Lieferanten, Katalog, Warenkorb und Bestellungen. Express-API, React, Postgres in Docker."
+          },
+          supply: {
+            title: "SupplyTable",
+            description: "Katalog von Lieferanten und Produkten, mit Anmeldung und Verlauf."
+          },
+          alentours: {
+            title: "Unternehmen in der Nähe",
+            description: "Karte der Unternehmen um einen Ort, mit Google Maps."
+          }
+        }
       },
       contact: {
-        title: "Lassen Sie uns zusammenarbeiten?",
-        description: "Ich stehe für Freelance-Projekte und berufliche Möglichkeiten zur Verfügung. Lassen Sie uns über Ihr Projekt sprechen!",
+        title: "Eine TSSR-Ausbildung?",
+        description: "Ich suche ein Unternehmen für einen Ausbildungsvertrag, zu unterschreiben vor dem 2. April 2027.",
         form: {
           title: "Senden Sie mir eine Nachricht",
           name: "Vollständiger Name",
