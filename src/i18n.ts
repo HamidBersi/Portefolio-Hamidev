@@ -24,7 +24,7 @@ export const resources = {
       },
       main: {
         hello: "Bonjour, Je suis",
-        description: "Recherche d’un contrat d’apprentissage en systèmes et réseaux, démarrage mars 2027, à Strasbourg. Des outils sont déjà en service dans des restaurants."
+        description: "Je cherche un contrat d’apprentissage en systèmes et réseaux à Strasbourg. Disponible dès janvier 2027. Des outils que j’ai créés tournent déjà dans deux restaurants."
       },
       about: {
         title: "À Propos de moi",
@@ -87,7 +87,7 @@ export const resources = {
       },
       contact: {
         title: "Une alternance TSSR ?",
-        description: "Je cherche une entreprise pour un contrat d’apprentissage, à signer avant le 2 avril 2027.",
+        description: "Je cherche une entreprise pour un contrat d’apprentissage TSSR, dès janvier 2027.",
         form: {
           title: "Envoyez-moi un message",
           name: "Nom complet",
@@ -126,7 +126,7 @@ export const resources = {
       },
       main: {
         hello: "Hello, I am",
-        description: "Looking for a systems and networks apprenticeship, starting March 2027, in Strasbourg. Some tools are already in daily use in restaurants."
+        description: "I am looking for a systems and networks apprenticeship in Strasbourg. Available from January 2027. Tools I built are already running in two restaurants."
       },
       about: {
         title: "About me",
@@ -189,7 +189,7 @@ export const resources = {
       },
       contact: {
         title: "A TSSR apprenticeship?",
-        description: "I am looking for a company for an apprenticeship contract, to be signed before 2 April 2027.",
+        description: "I am looking for a company for a TSSR apprenticeship contract, from January 2027.",
         form: {
           title: "Send me a message",
           name: "Full name",
@@ -228,7 +228,7 @@ export const resources = {
       },
       main: {
         hello: "Hallo, ich bin",
-        description: "Suche einen Ausbildungsvertrag in Systemen und Netzwerken, Start März 2027, in Straßburg. Einige Werkzeuge sind bereits täglich in Restaurants im Einsatz."
+        description: "Ich suche einen Ausbildungsvertrag in Systemen und Netzwerken in Straßburg. Verfügbar ab Januar 2027. Von mir entwickelte Werkzeuge laufen bereits in zwei Restaurants."
       },
       about: {
         title: "Über mich",
@@ -291,7 +291,7 @@ export const resources = {
       },
       contact: {
         title: "Eine TSSR-Ausbildung?",
-        description: "Ich suche ein Unternehmen für einen Ausbildungsvertrag, zu unterschreiben vor dem 2. April 2027.",
+        description: "Ich suche ein Unternehmen für einen Ausbildungsvertrag als TSSR, ab Januar 2027.",
         form: {
           title: "Senden Sie mir eine Nachricht",
           name: "Vollständiger Name",

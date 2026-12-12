@@ -41,7 +41,6 @@ const projects = [
   {
     id: "alentours",
     technologies: ["React", "TypeScript", "Google Maps"],
-    github: "https://github.com/HamidBersi/Entreprise-alentours",
     demo: "https://entreprise-alentours-5qa1.vercel.app",
   },
 ] as const;
@@ -63,7 +62,7 @@ const Projects = () => {
               description={t(`projects.items.${project.id}.description`)}
               image={"image" in project ? project.image : undefined}
               technologies={[...project.technologies]}
-              github={project.github}
+              github={"github" in project ? project.github : undefined}
               demo={"demo" in project ? project.demo : undefined}
               live={"live" in project ? project.live : false}
             />

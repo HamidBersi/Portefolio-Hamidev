@@ -14,12 +14,12 @@ function MediaCard() {
 
       <div className="space-y-4">
         <a
-          href="mailto:hamidbersi@gmail.com"
+          href="mailto:hamidbersi1@gmail.com"
           className="flex items-center gap-3 p-5 bg-gray-100 rounded-xl hover:bg-gray-200 transition-colors"
         >
           <FaEnvelope className="w-5 h-5 text-purple-500" />
           <span className="text-gray-800 font-medium">
-            hamidbersi@gmail.com
+            hamidbersi1@gmail.com
           </span>
         </a>
 
